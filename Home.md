@@ -6,4 +6,4 @@ Los metaleros son gente oscura, con largas cabelleras, que visten con sus chamar
 
 ![Foto de un buen metalero](https://i.imgur.com/iMFVX3T.jpg)
 
-[clic to page2](Page2)
+[click to page2](Page2)
