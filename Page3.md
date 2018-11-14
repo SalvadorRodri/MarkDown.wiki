@@ -8,8 +8,9 @@ Como bien dijo el cantante de los AIRON MAIDEN:
 -Joe Jonás 
 
 Lista de los mejores metalheads:
-| Metaleros                | 
-| --------------------------| 
-| Jamie Killhead | 
+
+|    Metaleros    | 
+| --------------- | 
+| Jamie Killhead  | 
 | Marc Fabregat   |  
 | Pere Baldomar   |  
