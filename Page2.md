@@ -4,6 +4,6 @@ Pasos para ser un buen metalero y seguir los pasos de SATAAAAAAAAAN!!! (leer con
    + Vestir bien negro
    + Escuchar Metal **_ImI_**
    + Alabar a *SATANÁS*
-   +
+   + Ver películas metaleras como : 
 
 [Seguir leyendo con vos de Ozzy Osbourne](Page3)
