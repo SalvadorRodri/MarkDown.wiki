@@ -1,2 +1,5 @@
-Welcome to the MarkDown wiki!
+**COMO SER BUEN METALERO**
+El metal es un género musical del cual se ha creado una tribu urbana, un estilo de vida.
+Los metaleros son gente oscura, con largas cabelleras, que visten con sus chamarras de cuero y sus cadenas. 
+
 [clic to page2](Page2)
